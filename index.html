@@ -1,0 +1,1107 @@
+<iframe class="absolute bg-white" srcdoc="&lt;html class=&quot;h-full&quot; lang=&quot;en&quot;&gt;&lt;head&gt;
+    &lt;meta charSet=&quot;UTF-8&quot; /&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;
+    &lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot; /&gt;
+    &lt;link
+      rel=&quot;preconnect&quot;
+      href=&quot;https://fonts.gstatic.com&quot;
+      crossOrigin=&quot;anonymous&quot;
+    /&gt;
+    &lt;link
+      id=&quot;google-fonts-link&quot;
+      href=&quot;https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap&quot;
+      rel=&quot;stylesheet&quot;
+    /&gt;
+    &lt;script
+      src=&quot;https://kit.fontawesome.com/8e98006f77.js&quot;
+      crossOrigin=&quot;anonymous&quot;
+    &gt;&lt;/script&gt;
+    &lt;script src=&quot;https://cdn.tailwindcss.com&quot;&gt;&lt;/script&gt;
+    &lt;style&gt;:root { --accent-color: #00d9ff; --accent2-color: #5a8eff; --accent3-color: #a78bfa; --accent4-color: #fbbf24; --primary-color: #1a4d7a; --dark-text-color: #0a1929; --gray-text-color: #8b9db0; --button-padding-x: 32px; --button-padding-y: 16px; --font-family-body: Outfit; --light-text-color: #ffffff; --dark-border-color: #1a4d7a; --light-border-color: #c5dae8; --font-family-heading: Sora; --button-rounded-radius: 8px; --dark-background-color: #0a1929; --light-background-color: #e8f2f7; --medium-background-color: #d4e5f0; --primary-button-text-color: #ffffff; --secondary-button-bg-color: rgba(255, 255, 255, 0.1); --secondary-button-text-color: #ffffff; --primary-button-hover-bg-color: #0d3a5c; --primary-button-hover-text-color: #00d9ff; --secondary-button-hover-bg-color: #ffffff; --secondary-button-hover-text-color: #1a4d7a; }&lt;/style&gt;
+    &lt;style&gt;
+
+.hovered-element {
+  outline: #3871E0 dashed 2px;
+}
+
+.clicked-element {
+  outline: #3871E0 solid 2px;
+}
+
+.clicked-code-section {
+  border: #3B82F6 solid 2px;
+}
+&lt;/style&gt;
+    &lt;style&gt;
+    /* Custom Animations */
+    @keyframes float {
+      0%, 100% { transform: translateY(0) translateX(0); }
+      25% { transform: translateY(-20px) translateX(10px); }
+      50% { transform: translateY(-10px) translateX(-10px); }
+      75% { transform: translateY(-30px) translateX(5px); }
+    }
+
+    @keyframes zoom {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes scroll {
+      0%, 100% { transform: translateY(0); opacity: 1; }
+      50% { transform: translateY(10px); opacity: 0.5; }
+    }
+
+    /* Apply animations */
+    .animate-float { animation: float 6s ease-in-out infinite; }
+    .animate-zoom { animation: zoom 30s ease-in-out infinite; }
+    .animate-fadeInUp { animation: fadeInUp 1s ease-out forwards; }
+    .animate-fadeInDown { animation: fadeInDown 1s ease-out forwards; }
+  &lt;/style&gt;
+    &lt;title&gt;IWS - Illustrator World Studio | Production Audiovisuelle Professionnelle &amp;amp; Création de Contenu&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Illustrator World Studio (IWS) transforme vos idées en productions audiovisuelles professionnelles. Filmmaking, clips vidéo, publicités, podcasts, courts-métrages et montage vidéo haut de gamme.&quot;&gt;
+&lt;meta name=&quot;language&quot; content=&quot;fr&quot;&gt;
+&lt;meta property=&quot;og:title&quot; content=&quot;IWS - Illustrator World Studio | Production Audiovisuelle Professionnelle&quot;&gt;
+&lt;meta property=&quot;og:description&quot; content=&quot;L'expertise de la création de contenu visuel à votre portée. Nous transformons vos idées en productions professionnelles, modernes et engageantes.&quot;&gt;
+&lt;meta name=&quot;twitter:card&quot; content=&quot;summary&quot;&gt;
+&lt;meta name=&quot;twitter:title&quot; content=&quot;IWS - Illustrator World Studio | Production Audiovisuelle Professionnelle&quot;&gt;
+&lt;meta name=&quot;twitter:description&quot; content=&quot;L'expertise de la création de contenu visuel à votre portée. Nous transformons vos idées en productions professionnelles, modernes et engageantes.&quot;&gt;
+  &lt;/head&gt;&lt;body class=&quot;h-full bg-white&quot;&gt;
+    &lt;div class=&quot;frame-root&quot;&gt;
+      &lt;div class=&quot;frame-content&quot;&gt;
+        &lt;div class=&quot;[font-family:var(--font-family-body)]&quot;&gt;&lt;div&gt;&lt;header class=&quot;fixed top-0 left-0 right-0 z-50 bg-[#0a1929]/95 backdrop-blur-md border-b border-[#1a4d7a]/30 code-section&quot; id=&quot;global-header&quot;&gt;
+  &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8&quot;&gt;
+    &lt;div class=&quot;flex items-center justify-between h-24&quot;&gt;
+      &lt;!-- Logo --&gt;
+      &lt;a href=&quot;/&quot; class=&quot;flex items-center&quot;&gt;
+        &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/db7c5910-8856-4acf-2898-83538eb0dc00/public&quot; alt=&quot;Illustrator World Studio - IWS&quot; data-logo=&quot;{&amp;quot;id&amp;quot;:&amp;quot;upload-WhatsApp Image 2026-02-21 at 22.48.57.jpeg&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;upload&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;h-28 py-2 w-auto&quot;&gt;
+      &lt;/a&gt;
+
+      &lt;!-- Desktop Navigation --&gt;
+      &lt;nav class=&quot;hidden lg:flex items-center gap-8&quot;&gt;
+        &lt;a href=&quot;/services&quot; class=&quot;text-white hover:text-[#00d9ff] transition-colors duration-300 font-medium&quot;&gt;Services&lt;/a&gt;
+        &lt;a href=&quot;/portfolio&quot; class=&quot;text-white hover:text-[#00d9ff] transition-colors duration-300 font-medium&quot;&gt;Portfolio&lt;/a&gt;
+        &lt;a href=&quot;/processus&quot; class=&quot;text-white hover:text-[#00d9ff] transition-colors duration-300 font-medium&quot;&gt;Processus&lt;/a&gt;
+        &lt;a href=&quot;/a-propos&quot; class=&quot;text-white hover:text-[#00d9ff] transition-colors duration-300 font-medium&quot;&gt;À Propos&lt;/a&gt;
+        &lt;a href=&quot;/contact&quot; class=&quot;bg-[#1a4d7a] hover:bg-[#0d3a5c] text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:text-[#00d9ff] hover:shadow-[0_0_20px_rgba(0,217,255,0.3)]&quot;&gt;
+          Démarrer Mon Projet
+        &lt;/a&gt;
+      &lt;/nav&gt;
+
+      &lt;!-- Mobile Menu Toggle --&gt;
+      &lt;button class=&quot;lg:hidden text-white p-2&quot; data-landingsite-mobile-menu-toggle=&quot;&quot; aria-label=&quot;Menu&quot;&gt;
+        &lt;i class=&quot;fa-solid fa-bars text-2xl&quot;&gt;&lt;/i&gt;
+      &lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Mobile Menu --&gt;
+  &lt;div class=&quot;lg:hidden hidden bg-[#0a1929]/98 backdrop-blur-lg border-t border-[#1a4d7a]/30&quot; data-landingsite-mobile-menu=&quot;&quot;&gt;
+    &lt;div class=&quot;px-4 py-6 space-y-4&quot;&gt;
+      &lt;a href=&quot;/services&quot; class=&quot;block text-white hover:text-[#00d9ff] transition-colors duration-300 font-medium text-lg py-2&quot;&gt;Services&lt;/a&gt;
+      &lt;a href=&quot;/portfolio&quot; class=&quot;block text-white hover:text-[#00d9ff] transition-colors duration-300 font-medium text-lg py-2&quot;&gt;Portfolio&lt;/a&gt;
+      &lt;a href=&quot;/processus&quot; class=&quot;block text-white hover:text-[#00d9ff] transition-colors duration-300 font-medium text-lg py-2&quot;&gt;Processus&lt;/a&gt;
+      &lt;a href=&quot;/a-propos&quot; class=&quot;block text-white hover:text-[#00d9ff] transition-colors duration-300 font-medium text-lg py-2&quot;&gt;À Propos&lt;/a&gt;
+      &lt;a href=&quot;/contact&quot; class=&quot;block bg-[#1a4d7a] text-white px-6 py-3 rounded-lg font-semibold text-center mt-4&quot;&gt;
+        Démarrer Mon Projet
+      &lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+&lt;/div&gt;&lt;div&gt;&lt;section class=&quot;relative min-h-screen flex items-center justify-center overflow-hidden pt-24 code-section&quot; id=&quot;s1kfld&quot;&gt;
+  &lt;!-- Video Background --&gt;
+  &lt;div class=&quot;absolute inset-0 z-0&quot;&gt;
+    &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/55707d6b-c922-4dc3-0ca4-dd31ca2f8c00/publicContain&quot; alt=&quot;Production video professionnelle en studio&quot; data-media=&quot;{&amp;quot;id&amp;quot;:&amp;quot;2206331261&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;iStock&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;w-full h-full object-cover scale-110 animate-[zoom_30s_ease-in-out_infinite]&quot;&gt;
+    &lt;!-- Overlay gradient --&gt;
+    &lt;div class=&quot;absolute inset-0 bg-gradient-to-b from-[#0a1929]/80 via-[#0a1929]/70 to-[#0a1929]&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,#0a1929_100%)]&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Animated particles/lights --&gt;
+  &lt;div class=&quot;absolute inset-0 z-10 overflow-hidden pointer-events-none&quot;&gt;
+    &lt;div class=&quot;absolute w-2 h-2 bg-[#00d9ff] rounded-full animate-[float_6s_ease-in-out_infinite]&quot; style=&quot;top: 20%; left: 10%; animation-delay: 0s;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute w-3 h-3 bg-[#5a8eff] rounded-full animate-[float_8s_ease-in-out_infinite]&quot; style=&quot;top: 60%; left: 85%; animation-delay: 1s;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute w-1 h-1 bg-white rounded-full animate-[float_5s_ease-in-out_infinite]&quot; style=&quot;top: 40%; left: 70%; animation-delay: 2s;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute w-2 h-2 bg-[#a78bfa] rounded-full animate-[float_7s_ease-in-out_infinite]&quot; style=&quot;top: 75%; left: 20%; animation-delay: 3s;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute w-1 h-1 bg-[#00d9ff] rounded-full animate-[float_9s_ease-in-out_infinite]&quot; style=&quot;top: 30%; left: 50%; animation-delay: 4s;&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Content --&gt;
+  &lt;div class=&quot;relative z-20 max-w-5xl mx-auto px-4 text-center&quot;&gt;
+    &lt;!-- Badge --&gt;
+    &lt;div class=&quot;inline-flex items-center gap-2 bg-[#1a4d7a]/30 border border-[#1a4d7a]/50 rounded-full px-4 py-2 mb-8 animate-[fadeInDown_1s_ease-out]&quot;&gt;
+      &lt;span class=&quot;w-2 h-2 bg-[#00d9ff] rounded-full animate-pulse&quot;&gt;&lt;/span&gt;
+      &lt;span class=&quot;text-white/80 text-sm font-medium&quot;&gt;✦ Production Audiovisuelle Premium&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Main Title with cinematic reveal --&gt;
+    &lt;h1 class=&quot;font-[Sora] text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6 animate-[fadeInUp_1s_ease-out_0.3s_both]&quot;&gt;
+      &lt;span class=&quot;block&quot;&gt;L'expertise de la création&lt;/span&gt;
+      &lt;span class=&quot;block text-transparent bg-clip-text bg-gradient-to-r from-white via-[#00d9ff] to-[#5a8eff]&quot;&gt;de contenu visuel à votre portée&lt;/span&gt;
+    &lt;/h1&gt;
+
+    &lt;!-- Subtitle --&gt;
+    &lt;p class=&quot;text-lg sm:text-xl text-white/70 max-w-2xl mx-auto mb-10 animate-[fadeInUp_1s_ease-out_0.6s_both]&quot;&gt;
+      Nous transformons vos idées en productions professionnelles, modernes et
+      engageantes. Chaque projet devient une œuvre cinématographique unique.
+    &lt;/p&gt;
+
+    &lt;!-- CTAs --&gt;
+    &lt;div class=&quot;flex flex-col sm:flex-row items-center justify-center gap-4 animate-[fadeInUp_1s_ease-out_0.9s_both]&quot;&gt;
+      &lt;a href=&quot;/portfolio&quot; class=&quot;group relative inline-flex items-center gap-3 bg-[#1a4d7a] hover:bg-[#0d3a5c] text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 hover:text-[#00d9ff] hover:shadow-[0_0_30px_rgba(0,217,255,0.4)] overflow-hidden&quot;&gt;
+        &lt;span class=&quot;relative z-10&quot;&gt;Voir nos réalisations&lt;/span&gt;
+        &lt;i class=&quot;fa-solid fa-play relative z-10 transition-transform duration-300 group-hover:translate-x-1&quot;&gt;&lt;/i&gt;
+        &lt;div class=&quot;absolute inset-0 bg-gradient-to-r from-[#00d9ff]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300&quot;&gt;&lt;/div&gt;
+      &lt;/a&gt;
+      &lt;a href=&quot;/contact&quot; class=&quot;group inline-flex items-center gap-3 border-2 border-white/30 hover:border-[#00d9ff] text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 hover:bg-[#00d9ff]/10 hover:text-[#00d9ff]&quot;&gt;
+        &lt;i class=&quot;fa-regular fa-envelope&quot;&gt;&lt;/i&gt;
+        &lt;span&gt;Demander un projet sur mesure&lt;/span&gt;
+      &lt;/a&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Scroll indicator --&gt;
+    &lt;div class=&quot;absolute bottom-8 left-1/2 -translate-x-1/2 animate-[bounce_2s_infinite]&quot;&gt;
+      &lt;div class=&quot;w-6 h-10 border-2 border-white/30 rounded-full flex items-start justify-center p-2&quot;&gt;
+        &lt;div class=&quot;w-1 h-2 bg-[#00d9ff] rounded-full animate-[scroll_2s_ease-in-out_infinite]&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Bottom wave --&gt;
+  &lt;div class=&quot;absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-[#0a1929] to-transparent&quot;&gt;&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;relative py-24 bg-[#0a1929] overflow-hidden code-section&quot; id=&quot;shs7q4a&quot;&gt;
+  &lt;!-- Background effects --&gt;
+  &lt;div class=&quot;absolute inset-0 opacity-20&quot;&gt;
+    &lt;div class=&quot;absolute top-0 left-1/4 w-96 h-96 bg-[#1a4d7a] rounded-full blur-[150px]&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute bottom-0 right-1/4 w-96 h-96 bg-[#00d9ff]/20 rounded-full blur-[150px]&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;relative max-w-7xl mx-auto px-4&quot;&gt;
+    &lt;!-- Section Header --&gt;
+    &lt;div class=&quot;text-center mb-16&quot;&gt;
+      &lt;span class=&quot;inline-block text-[#00d9ff] font-semibold text-sm tracking-wider uppercase mb-4&quot;&gt;Ce que nous faisons&lt;/span&gt;
+      &lt;h2 class=&quot;font-[Sora] text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6&quot;&gt;
+        Nos
+        &lt;span class=&quot;text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#5a8eff]&quot;&gt;Services&lt;/span&gt;
+      &lt;/h2&gt;
+      &lt;p class=&quot;text-white/60 max-w-2xl mx-auto text-lg&quot;&gt;
+        Une gamme complète de services audiovisuels pour donner vie à votre
+        vision créative
+      &lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Services Grid --&gt;
+    &lt;div class=&quot;grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6&quot;&gt;
+      &lt;!-- Service Card 1 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-6 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)] hover:-translate-y-2&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 rounded-2xl bg-gradient-to-br from-[#00d9ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;relative&quot;&gt;
+          &lt;div class=&quot;w-14 h-14 bg-[#1a4d7a]/50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-[#00d9ff]/20 transition-colors duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-film text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-2 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Filmmaking
+          &lt;/h3&gt;
+          &lt;p class=&quot;text-white/60 text-sm mb-4&quot;&gt;
+            Productions cinématographiques de haute qualité pour tous vos
+            projets.
+          &lt;/p&gt;
+          &lt;a href=&quot;/services/filmmaking&quot; class=&quot;inline-flex items-center text-[#00d9ff] text-sm font-medium group-hover:gap-3 gap-2 transition-all duration-300&quot;&gt;
+            &lt;span&gt;Voir plus&lt;/span&gt;
+            &lt;i class=&quot;fa-solid fa-arrow-right text-xs&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Service Card 2 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-6 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)] hover:-translate-y-2&quot; style=&quot;animation-delay: 0.1s;&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 rounded-2xl bg-gradient-to-br from-[#00d9ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;relative&quot;&gt;
+          &lt;div class=&quot;w-14 h-14 bg-[#1a4d7a]/50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-[#00d9ff]/20 transition-colors duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-music text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-2 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Clip Vidéo
+          &lt;/h3&gt;
+          &lt;p class=&quot;text-white/60 text-sm mb-4&quot;&gt;
+            Clips musicaux et vidéos promotionnels créatifs et impactants.
+          &lt;/p&gt;
+          &lt;a href=&quot;/services/clip-video&quot; class=&quot;inline-flex items-center text-[#00d9ff] text-sm font-medium group-hover:gap-3 gap-2 transition-all duration-300&quot;&gt;
+            &lt;span&gt;Voir plus&lt;/span&gt;
+            &lt;i class=&quot;fa-solid fa-arrow-right text-xs&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Service Card 3 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-6 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)] hover:-translate-y-2&quot; style=&quot;animation-delay: 0.2s;&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 rounded-2xl bg-gradient-to-br from-[#00d9ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;relative&quot;&gt;
+          &lt;div class=&quot;w-14 h-14 bg-[#1a4d7a]/50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-[#00d9ff]/20 transition-colors duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-bullhorn text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-2 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Vidéo Publicitaire
+          &lt;/h3&gt;
+          &lt;p class=&quot;text-white/60 text-sm mb-4&quot;&gt;
+            Campagnes vidéo publicitaires stratégiques à fort impact.
+          &lt;/p&gt;
+          &lt;a href=&quot;/services/video-publicitaire&quot; class=&quot;inline-flex items-center text-[#00d9ff] text-sm font-medium group-hover:gap-3 gap-2 transition-all duration-300&quot;&gt;
+            &lt;span&gt;Voir plus&lt;/span&gt;
+            &lt;i class=&quot;fa-solid fa-arrow-right text-xs&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Service Card 4 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-6 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)] hover:-translate-y-2&quot; style=&quot;animation-delay: 0.3s;&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 rounded-2xl bg-gradient-to-br from-[#00d9ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;relative&quot;&gt;
+          &lt;div class=&quot;w-14 h-14 bg-[#1a4d7a]/50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-[#00d9ff]/20 transition-colors duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-podcast text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-2 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Podcast
+          &lt;/h3&gt;
+          &lt;p class=&quot;text-white/60 text-sm mb-4&quot;&gt;
+            Production podcast professionnelle audio et vidéo.
+          &lt;/p&gt;
+          &lt;a href=&quot;/services/podcast&quot; class=&quot;inline-flex items-center text-[#00d9ff] text-sm font-medium group-hover:gap-3 gap-2 transition-all duration-300&quot;&gt;
+            &lt;span&gt;Voir plus&lt;/span&gt;
+            &lt;i class=&quot;fa-solid fa-arrow-right text-xs&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Service Card 5 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-6 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)] hover:-translate-y-2&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 rounded-2xl bg-gradient-to-br from-[#00d9ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;relative&quot;&gt;
+          &lt;div class=&quot;w-14 h-14 bg-[#1a4d7a]/50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-[#00d9ff]/20 transition-colors duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-video text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-2 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Interview
+          &lt;/h3&gt;
+          &lt;p class=&quot;text-white/60 text-sm mb-4&quot;&gt;
+            Captations d'interviews professionnelles et éditoriales.
+          &lt;/p&gt;
+          &lt;a href=&quot;/services&quot; class=&quot;inline-flex items-center text-[#00d9ff] text-sm font-medium group-hover:gap-3 gap-2 transition-all duration-300&quot;&gt;
+            &lt;span&gt;Voir plus&lt;/span&gt;
+            &lt;i class=&quot;fa-solid fa-arrow-right text-xs&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Service Card 6 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-6 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)] hover:-translate-y-2&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 rounded-2xl bg-gradient-to-br from-[#00d9ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;relative&quot;&gt;
+          &lt;div class=&quot;w-14 h-14 bg-[#1a4d7a]/50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-[#00d9ff]/20 transition-colors duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-clapperboard text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-2 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Court-métrage
+          &lt;/h3&gt;
+          &lt;p class=&quot;text-white/60 text-sm mb-4&quot;&gt;
+            Création de courts métrages narratifs et expérimentaux.
+          &lt;/p&gt;
+          &lt;a href=&quot;/services&quot; class=&quot;inline-flex items-center text-[#00d9ff] text-sm font-medium group-hover:gap-3 gap-2 transition-all duration-300&quot;&gt;
+            &lt;span&gt;Voir plus&lt;/span&gt;
+            &lt;i class=&quot;fa-solid fa-arrow-right text-xs&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Service Card 7 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-6 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)] hover:-translate-y-2&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 rounded-2xl bg-gradient-to-br from-[#00d9ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;relative&quot;&gt;
+          &lt;div class=&quot;w-14 h-14 bg-[#1a4d7a]/50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-[#00d9ff]/20 transition-colors duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-scissors text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-2 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Montage Vidéo
+          &lt;/h3&gt;
+          &lt;p class=&quot;text-white/60 text-sm mb-4&quot;&gt;
+            Post-production professionnelle et étalonnage.
+          &lt;/p&gt;
+          &lt;a href=&quot;/services&quot; class=&quot;inline-flex items-center text-[#00d9ff] text-sm font-medium group-hover:gap-3 gap-2 transition-all duration-300&quot;&gt;
+            &lt;span&gt;Voir plus&lt;/span&gt;
+            &lt;i class=&quot;fa-solid fa-arrow-right text-xs&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Service Card 8 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-6 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)] hover:-translate-y-2&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 rounded-2xl bg-gradient-to-br from-[#00d9ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;relative&quot;&gt;
+          &lt;div class=&quot;w-14 h-14 bg-[#1a4d7a]/50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-[#00d9ff]/20 transition-colors duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-pen-nib text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-2 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Script &amp;amp; Storytelling
+          &lt;/h3&gt;
+          &lt;p class=&quot;text-white/60 text-sm mb-4&quot;&gt;
+            Rédaction de scénarios et narration créative.
+          &lt;/p&gt;
+          &lt;a href=&quot;/services&quot; class=&quot;inline-flex items-center text-[#00d9ff] text-sm font-medium group-hover:gap-3 gap-2 transition-all duration-300&quot;&gt;
+            &lt;span&gt;Voir plus&lt;/span&gt;
+            &lt;i class=&quot;fa-solid fa-arrow-right text-xs&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- View All Services Button --&gt;
+    &lt;div class=&quot;text-center mt-12&quot;&gt;
+      &lt;a href=&quot;/services&quot; class=&quot;inline-flex items-center gap-3 border border-[#00d9ff] text-[#00d9ff] px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-[#00d9ff] hover:text-[#0a1929]&quot;&gt;
+        &lt;span&gt;Voir tous nos services&lt;/span&gt;
+        &lt;i class=&quot;fa-solid fa-arrow-right&quot;&gt;&lt;/i&gt;
+      &lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;relative py-24 bg-[#0a1929] overflow-hidden code-section&quot; id=&quot;sca9wns&quot;&gt;
+  &lt;!-- Background with parallax effect --&gt;
+  &lt;div class=&quot;absolute inset-0&quot;&gt;
+    &lt;div class=&quot;absolute top-1/4 right-0 w-[600px] h-[600px] bg-[#00d9ff]/5 rounded-full blur-[200px]&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute bottom-1/4 left-0 w-[400px] h-[400px] bg-[#1a4d7a]/20 rounded-full blur-[150px]&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;relative max-w-7xl mx-auto px-4&quot;&gt;
+    &lt;!-- Section Header --&gt;
+    &lt;div class=&quot;text-center mb-16&quot;&gt;
+      &lt;span class=&quot;inline-block text-[#00d9ff] font-semibold text-sm tracking-wider uppercase mb-4&quot;&gt;Notre Travail&lt;/span&gt;
+      &lt;h2 class=&quot;font-[Sora] text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6&quot;&gt;
+        Show&lt;span class=&quot;text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#5a8eff]&quot;&gt;reel&lt;/span&gt;
+      &lt;/h2&gt;
+      &lt;p class=&quot;text-white/60 max-w-2xl mx-auto text-lg mb-8&quot;&gt;
+        Découvrez la qualité qui distingue IWS. Chaque projet est une
+        opportunité de créer quelque chose d'exceptionnel.
+      &lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Video Grid --&gt;
+    &lt;div class=&quot;grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6&quot;&gt;
+      &lt;!-- Video Item 1 --&gt;
+      &lt;div class=&quot;group relative aspect-video rounded-2xl overflow-hidden cursor-pointer border border-[#1a4d7a]/30 hover:border-[#00d9ff]/50 transition-all duration-500&quot;&gt;
+        &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/3710ee6f-7ae6-440c-faa6-16c91d05a300/public&quot; alt=&quot;Production cinématographique professionnelle&quot; data-media=&quot;{&amp;quot;id&amp;quot;:&amp;quot;2218955992&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;iStock&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;w-full h-full object-cover transition-transform duration-700 group-hover:scale-110&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 bg-gradient-to-t from-[#0a1929] via-[#0a1929]/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity&quot;&gt;&lt;/div&gt;
+
+        &lt;!-- Play Button --&gt;
+        &lt;div class=&quot;absolute inset-0 flex items-center justify-center&quot;&gt;
+          &lt;div class=&quot;w-16 h-16 bg-[#00d9ff]/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-[#00d9ff]/50 group-hover:scale-110 group-hover:bg-[#00d9ff]/40 transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-play text-white text-xl ml-1&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Content overlay --&gt;
+        &lt;div class=&quot;absolute bottom-0 left-0 right-0 p-6&quot;&gt;
+          &lt;span class=&quot;inline-block px-3 py-1 bg-[#1a4d7a]/80 backdrop-blur-sm rounded-full text-xs text-white mb-2&quot;&gt;Court-métrage&lt;/span&gt;
+          &lt;h3 class=&quot;font-[Sora] text-lg font-semibold text-white group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Titre du Projet
+          &lt;/h3&gt;
+        &lt;/div&gt;
+
+        &lt;!-- Hover glow effect --&gt;
+        &lt;div class=&quot;absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,217,255,0.3)_0%,transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Video Item 2 --&gt;
+      &lt;div class=&quot;group relative aspect-video rounded-2xl overflow-hidden cursor-pointer border border-[#1a4d7a]/30 hover:border-[#00d9ff]/50 transition-all duration-500&quot;&gt;
+        &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/44dc4a0f-4980-477d-f42d-27df5f343400/public&quot; alt=&quot;Émission de télévision en production&quot; data-media=&quot;{&amp;quot;id&amp;quot;:&amp;quot;2230065342&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;iStock&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;w-full h-full object-cover transition-transform duration-700 group-hover:scale-110&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 bg-gradient-to-t from-[#0a1929] via-[#0a1929]/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 flex items-center justify-center&quot;&gt;
+          &lt;div class=&quot;w-16 h-16 bg-[#00d9ff]/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-[#00d9ff]/50 group-hover:scale-110 group-hover:bg-[#00d9ff]/40 transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-play text-white text-xl ml-1&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute bottom-0 left-0 right-0 p-6&quot;&gt;
+          &lt;span class=&quot;inline-block px-3 py-1 bg-[#1a4d7a]/80 backdrop-blur-sm rounded-full text-xs text-white mb-2&quot;&gt;Interview&lt;/span&gt;
+          &lt;h3 class=&quot;font-[Sora] text-lg font-semibold text-white group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Titre du Projet
+          &lt;/h3&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,217,255,0.3)_0%,transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Video Item 3 --&gt;
+      &lt;div class=&quot;group relative aspect-video rounded-2xl overflow-hidden cursor-pointer border border-[#1a4d7a]/30 hover:border-[#00d9ff]/50 transition-all duration-500&quot;&gt;
+        &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/0f2ae7c9-38e2-4c91-a1f4-97546bafa100/public&quot; alt=&quot;Studio vidéo professionnel avec écran vert&quot; data-media=&quot;{&amp;quot;id&amp;quot;:&amp;quot;1444205512&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;iStock&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;w-full h-full object-cover transition-transform duration-700 group-hover:scale-110&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 bg-gradient-to-t from-[#0a1929] via-[#0a1929]/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 flex items-center justify-center&quot;&gt;
+          &lt;div class=&quot;w-16 h-16 bg-[#00d9ff]/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-[#00d9ff]/50 group-hover:scale-110 group-hover:bg-[#00d9ff]/40 transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-play text-white text-xl ml-1&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute bottom-0 left-0 right-0 p-6&quot;&gt;
+          &lt;span class=&quot;inline-block px-3 py-1 bg-[#1a4d7a]/80 backdrop-blur-sm rounded-full text-xs text-white mb-2&quot;&gt;Publicité&lt;/span&gt;
+          &lt;h3 class=&quot;font-[Sora] text-lg font-semibold text-white group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Titre du Projet
+          &lt;/h3&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,217,255,0.3)_0%,transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Video Item 4 --&gt;
+      &lt;div class=&quot;group relative aspect-video rounded-2xl overflow-hidden cursor-pointer border border-[#1a4d7a]/30 hover:border-[#00d9ff]/50 transition-all duration-500&quot;&gt;
+        &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/e08c2369-e03b-4985-b5f3-24032ceb9400/publicContain&quot; alt=&quot;Directeur de production sur un plateau&quot; data-media=&quot;{&amp;quot;id&amp;quot;:&amp;quot;2231431791&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;iStock&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;w-full h-full object-cover transition-transform duration-700 group-hover:scale-110&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 bg-gradient-to-t from-[#0a1929] via-[#0a1929]/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 flex items-center justify-center&quot;&gt;
+          &lt;div class=&quot;w-16 h-16 bg-[#00d9ff]/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-[#00d9ff]/50 group-hover:scale-110 group-hover:bg-[#00d9ff]/40 transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-play text-white text-xl ml-1&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute bottom-0 left-0 right-0 p-6&quot;&gt;
+          &lt;span class=&quot;inline-block px-3 py-1 bg-[#1a4d7a]/80 backdrop-blur-sm rounded-full text-xs text-white mb-2&quot;&gt;Clip Vidéo&lt;/span&gt;
+          &lt;h3 class=&quot;font-[Sora] text-lg font-semibold text-white group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Titre du Projet
+          &lt;/h3&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,217,255,0.3)_0%,transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Video Item 5 --&gt;
+      &lt;div class=&quot;group relative aspect-video rounded-2xl overflow-hidden cursor-pointer border border-[#1a4d7a]/30 hover:border-[#00d9ff]/50 transition-all duration-500&quot;&gt;
+        &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/36104afa-c410-49c7-0898-491534e99300/publicContain&quot; alt=&quot;Caméra professionnelle en extérieur&quot; data-media=&quot;{&amp;quot;id&amp;quot;:&amp;quot;2237306548&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;iStock&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;w-full h-full object-cover transition-transform duration-700 group-hover:scale-110&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 bg-gradient-to-t from-[#0a1929] via-[#0a1929]/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 flex items-center justify-center&quot;&gt;
+          &lt;div class=&quot;w-16 h-16 bg-[#00d9ff]/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-[#00d9ff]/50 group-hover:scale-110 group-hover:bg-[#00d9ff]/40 transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-play text-white text-xl ml-1&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute bottom-0 left-0 right-0 p-6&quot;&gt;
+          &lt;span class=&quot;inline-block px-3 py-1 bg-[#1a4d7a]/80 backdrop-blur-sm rounded-full text-xs text-white mb-2&quot;&gt;Vlog&lt;/span&gt;
+          &lt;h3 class=&quot;font-[Sora] text-lg font-semibold text-white group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Titre du Projet
+          &lt;/h3&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,217,255,0.3)_0%,transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Video Item 6 --&gt;
+      &lt;div class=&quot;group relative aspect-video rounded-2xl overflow-hidden cursor-pointer border border-[#1a4d7a]/30 hover:border-[#00d9ff]/50 transition-all duration-500&quot;&gt;
+        &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/0d231cf9-b5ef-46fb-37a5-f8359f5e6000/public&quot; alt=&quot;Créatrice de contenu avec équipement professionnel&quot; data-media=&quot;{&amp;quot;id&amp;quot;:&amp;quot;2202186514&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;iStock&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;w-full h-full object-cover transition-transform duration-700 group-hover:scale-110&quot;&gt;
+        &lt;div class=&quot;absolute inset-0 bg-gradient-to-t from-[#0a1929] via-[#0a1929]/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 flex items-center justify-center&quot;&gt;
+          &lt;div class=&quot;w-16 h-16 bg-[#00d9ff]/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-[#00d9ff]/50 group-hover:scale-110 group-hover:bg-[#00d9ff]/40 transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-play text-white text-xl ml-1&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute bottom-0 left-0 right-0 p-6&quot;&gt;
+          &lt;span class=&quot;inline-block px-3 py-1 bg-[#1a4d7a]/80 backdrop-blur-sm rounded-full text-xs text-white mb-2&quot;&gt;Contenu Digital&lt;/span&gt;
+          &lt;h3 class=&quot;font-[Sora] text-lg font-semibold text-white group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+            Titre du Projet
+          &lt;/h3&gt;
+        &lt;/div&gt;
+
+        &lt;div class=&quot;absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(0,217,255,0.3)_0%,transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- CTA --&gt;
+    &lt;div class=&quot;text-center mt-12&quot;&gt;
+      &lt;a href=&quot;/portfolio&quot; class=&quot;inline-flex items-center gap-3 bg-[#1a4d7a] hover:bg-[#0d3a5c] text-white px-8 py-4 rounded-lg font-semibold transition-all duration-300 hover:text-[#00d9ff] hover:shadow-[0_0_30px_rgba(0,217,255,0.3)]&quot;&gt;
+        &lt;span&gt;Découvrir tout le portfolio&lt;/span&gt;
+        &lt;i class=&quot;fa-solid fa-arrow-right&quot;&gt;&lt;/i&gt;
+      &lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;relative py-24 bg-gradient-to-b from-[#0a1929] to-[#0d2137] overflow-hidden code-section&quot; id=&quot;s8cjo9c&quot;&gt;
+  &lt;!-- Background Pattern --&gt;
+  &lt;div class=&quot;absolute inset-0 opacity-10&quot;&gt;
+    &lt;div class=&quot;absolute top-0 left-0 w-full h-full&quot; style=&quot;background-image: radial-gradient(circle at 1px 1px, rgba(0,217,255,0.3) 1px, transparent 0); background-size: 40px 40px;&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;relative max-w-7xl mx-auto px-4&quot;&gt;
+    &lt;!-- Section Header --&gt;
+    &lt;div class=&quot;text-center mb-16&quot;&gt;
+      &lt;span class=&quot;inline-block text-[#00d9ff] font-semibold text-sm tracking-wider uppercase mb-4&quot;&gt;Notre Méthodologie&lt;/span&gt;
+      &lt;h2 class=&quot;font-[Sora] text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6&quot;&gt;
+        Processus de
+        &lt;span class=&quot;text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#5a8eff]&quot;&gt;Création&lt;/span&gt;
+      &lt;/h2&gt;
+      &lt;p class=&quot;text-white/60 max-w-2xl mx-auto text-lg&quot;&gt;
+        Une approche structurée pour garantir l'excellence à chaque étape de
+        votre projet
+      &lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Process Steps --&gt;
+    &lt;div class=&quot;grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6&quot;&gt;
+      &lt;!-- Step 1 --&gt;
+      &lt;div class=&quot;relative group&quot;&gt;
+        &lt;!-- Connector Line (hidden on mobile) --&gt;
+        &lt;div class=&quot;hidden lg:block absolute top-16 left-full w-full h-0.5 bg-gradient-to-r from-[#1a4d7a] to-[#00d9ff]/50 z-0&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-8 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)]&quot;&gt;
+          &lt;!-- Step Number --&gt;
+          &lt;div class=&quot;absolute -top-4 left-8 w-12 h-12 bg-[#1a4d7a] border-2 border-[#00d9ff] rounded-xl flex items-center justify-center&quot;&gt;
+            &lt;span class=&quot;font-[Sora] text-xl font-bold text-[#00d9ff]&quot;&gt;01&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class=&quot;pt-6&quot;&gt;
+            &lt;!-- Icon --&gt;
+            &lt;div class=&quot;w-16 h-16 bg-[#1a4d7a]/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300&quot;&gt;
+              &lt;i class=&quot;fa-solid fa-lightbulb text-3xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+            &lt;/div&gt;
+
+            &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-3&quot;&gt;
+              Concept &amp;amp; Scénario
+            &lt;/h3&gt;
+            &lt;p class=&quot;text-white/60 text-sm leading-relaxed&quot;&gt;
+              Définition de votre vision, rédaction du scénario et préparation
+              détaillées pour une production parfaitement alignée avec vos
+              objectifs.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Step 2 --&gt;
+      &lt;div class=&quot;relative group&quot;&gt;
+        &lt;div class=&quot;hidden lg:block absolute top-16 left-full w-full h-0.5 bg-gradient-to-r from-[#1a4d7a] to-[#00d9ff]/50 z-0&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-8 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)]&quot;&gt;
+          &lt;div class=&quot;absolute -top-4 left-8 w-12 h-12 bg-[#1a4d7a] border-2 border-[#00d9ff] rounded-xl flex items-center justify-center&quot;&gt;
+            &lt;span class=&quot;font-[Sora] text-xl font-bold text-[#00d9ff]&quot;&gt;02&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class=&quot;pt-6&quot;&gt;
+            &lt;div class=&quot;w-16 h-16 bg-[#1a4d7a]/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300&quot;&gt;
+              &lt;i class=&quot;fa-solid fa-video text-3xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+            &lt;/div&gt;
+
+            &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-3&quot;&gt;
+              Tournage Professionnel
+            &lt;/h3&gt;
+            &lt;p class=&quot;text-white/60 text-sm leading-relaxed&quot;&gt;
+              Captation avec équipements cinematographiques de pointe, éclairage
+              professionnel et direction d'acteurs pour un rendu optimal.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Step 3 --&gt;
+      &lt;div class=&quot;relative group&quot;&gt;
+        &lt;div class=&quot;hidden lg:block absolute top-16 left-full w-full h-0.5 bg-gradient-to-r from-[#1a4d7a] to-[#00d9ff]/50 z-0&quot;&gt;&lt;/div&gt;
+
+        &lt;div class=&quot;relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-8 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)]&quot;&gt;
+          &lt;div class=&quot;absolute -top-4 left-8 w-12 h-12 bg-[#1a4d7a] border-2 border-[#00d9ff] rounded-xl flex items-center justify-center&quot;&gt;
+            &lt;span class=&quot;font-[Sora] text-xl font-bold text-[#00d9ff]&quot;&gt;03&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class=&quot;pt-6&quot;&gt;
+            &lt;div class=&quot;w-16 h-16 bg-[#1a4d7a]/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300&quot;&gt;
+              &lt;i class=&quot;fa-solid fa-wand-magic-sparkles text-3xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+            &lt;/div&gt;
+
+            &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-3&quot;&gt;
+              Montage &amp;amp; Traitement
+            &lt;/h3&gt;
+            &lt;p class=&quot;text-white/60 text-sm leading-relaxed&quot;&gt;
+              Post-production incluant montage, étalonnage colorimétrique,
+              effets visuels et sound design pour un résultat cinématographique.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Step 4 --&gt;
+      &lt;div class=&quot;relative group&quot;&gt;
+        &lt;div class=&quot;relative bg-gradient-to-br from-[#1a4d7a]/20 to-[#0a1929] border border-[#1a4d7a]/30 rounded-2xl p-8 transition-all duration-500 hover:border-[#00d9ff]/50 hover:shadow-[0_0_40px_rgba(0,217,255,0.15)]&quot;&gt;
+          &lt;div class=&quot;absolute -top-4 left-8 w-12 h-12 bg-[#1a4d7a] border-2 border-[#00d9ff] rounded-xl flex items-center justify-center&quot;&gt;
+            &lt;span class=&quot;font-[Sora] text-xl font-bold text-[#00d9ff]&quot;&gt;04&lt;/span&gt;
+          &lt;/div&gt;
+
+          &lt;div class=&quot;pt-6&quot;&gt;
+            &lt;div class=&quot;w-16 h-16 bg-[#1a4d7a]/30 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300&quot;&gt;
+              &lt;i class=&quot;fa-solid fa-rocket text-3xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+            &lt;/div&gt;
+
+            &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-3&quot;&gt;
+              Livraison Premium
+            &lt;/h3&gt;
+            &lt;p class=&quot;text-white/60 text-sm leading-relaxed&quot;&gt;
+              Livraison des fichiers dans tous les formats souhaités,
+              optimisation pour les plateformes et support technique inclus.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- CTA --&gt;
+    &lt;div class=&quot;text-center mt-16&quot;&gt;
+      &lt;a href=&quot;/processus&quot; class=&quot;inline-flex items-center gap-3 border border-[#00d9ff] text-[#00d9ff] px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-[#00d9ff] hover:text-[#0a1929]&quot;&gt;
+        &lt;span&gt;En savoir plus sur notre processus&lt;/span&gt;
+        &lt;i class=&quot;fa-solid fa-arrow-right&quot;&gt;&lt;/i&gt;
+      &lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;relative py-24 bg-[#0a1929] overflow-hidden code-section&quot; id=&quot;sqpdla&quot;&gt;
+  &lt;!-- Bokeh effects --&gt;
+  &lt;div class=&quot;absolute inset-0&quot;&gt;
+    &lt;div class=&quot;absolute top-20 left-1/4 w-72 h-72 bg-[#00d9ff]/10 rounded-full blur-[100px] animate-pulse&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute bottom-20 right-1/4 w-96 h-96 bg-[#5a8eff]/10 rounded-full blur-[120px] animate-pulse&quot; style=&quot;animation-delay: 1s;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute top-1/2 left-1/2 w-64 h-64 bg-[#a78bfa]/10 rounded-full blur-[80px] animate-pulse&quot; style=&quot;animation-delay: 2s;&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;relative max-w-7xl mx-auto px-4&quot;&gt;
+    &lt;!-- Section Header --&gt;
+    &lt;div class=&quot;text-center mb-16&quot;&gt;
+      &lt;span class=&quot;inline-block text-[#00d9ff] font-semibold text-sm tracking-wider uppercase mb-4&quot;&gt;Nos Avantages&lt;/span&gt;
+      &lt;h2 class=&quot;font-[Sora] text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-6&quot;&gt;
+        Pourquoi
+        &lt;span class=&quot;text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#5a8eff]&quot;&gt;Nous Choisir&lt;/span&gt;
+        ?
+      &lt;/h2&gt;
+      &lt;p class=&quot;text-white/60 max-w-2xl mx-auto text-lg&quot;&gt;
+        L'expertise qui fait la différence pour vos projets audiovisuels
+      &lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Features Grid --&gt;
+    &lt;div class=&quot;grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto&quot;&gt;
+      &lt;!-- Feature 1 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/10 to-transparent border border-[#1a4d7a]/20 rounded-2xl p-8 transition-all duration-500 hover:border-[#00d9ff]/40 hover:bg-[#1a4d7a]/20&quot;&gt;
+        &lt;div class=&quot;flex items-start gap-6&quot;&gt;
+          &lt;div class=&quot;flex-shrink-0 w-16 h-16 bg-[#1a4d7a]/30 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-gem text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-3 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+              Qualité Cinématique
+            &lt;/h3&gt;
+            &lt;p class=&quot;text-white/60 leading-relaxed&quot;&gt;
+              Chaque projet bénéficie d'une attention méticuleuse aux détails,
+              un éclairage professionnel et une-post-production irréprochable
+              pour un résultat digne des plus grands studios.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Feature 2 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/10 to-transparent border border-[#1a4d7a]/20 rounded-2xl p-8 transition-all duration-500 hover:border-[#00d9ff]/40 hover:bg-[#1a4d7a]/20&quot;&gt;
+        &lt;div class=&quot;flex items-start gap-6&quot;&gt;
+          &lt;div class=&quot;flex-shrink-0 w-16 h-16 bg-[#1a4d7a]/30 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-rocket text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-3 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+              Livraison Rapide &amp;amp; Professionnelle
+            &lt;/h3&gt;
+            &lt;p class=&quot;text-white/60 leading-relaxed&quot;&gt;
+              Nous respectons les délais avec rigueur. Votre projet livré dans
+              les temps, avec un niveau de qualité constant et prévisible.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Feature 3 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/10 to-transparent border border-[#1a4d7a]/20 rounded-2xl p-8 transition-all duration-500 hover:border-[#00d9ff]/40 hover:bg-[#1a4d7a]/20&quot;&gt;
+        &lt;div class=&quot;flex items-start gap-6&quot;&gt;
+          &lt;div class=&quot;flex-shrink-0 w-16 h-16 bg-[#1a4d7a]/30 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-microphone-lines text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-3 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+              Expertise Storytelling Avancée
+            &lt;/h3&gt;
+            &lt;p class=&quot;text-white/60 leading-relaxed&quot;&gt;
+              Nous ne faisons pas que filmer — nous racontons des histoires.
+              Chaque narration est crafted pour captiver votre audience et
+              transmettre votre message avec impact.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Feature 4 --&gt;
+      &lt;div class=&quot;group relative bg-gradient-to-br from-[#1a4d7a]/10 to-transparent border border-[#1a4d7a]/20 rounded-2xl p-8 transition-all duration-500 hover:border-[#00d9ff]/40 hover:bg-[#1a4d7a]/20&quot;&gt;
+        &lt;div class=&quot;flex items-start gap-6&quot;&gt;
+          &lt;div class=&quot;flex-shrink-0 w-16 h-16 bg-[#1a4d7a]/30 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-palette text-2xl text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h3 class=&quot;font-[Sora] text-xl font-semibold text-white mb-3 group-hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;
+              Créativité Illimitée &amp;amp; Originalité
+            &lt;/h3&gt;
+            &lt;p class=&quot;text-white/60 leading-relaxed&quot;&gt;
+              Des concepts visuels uniques qui vous distinguent de la
+              concurrence. Chaque projet est une opportunité d'innover et de
+              repousser les limites créatives.
+            &lt;/p&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Stats --&gt;
+    &lt;div class=&quot;grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 pt-16 border-t border-[#1a4d7a]/30&quot;&gt;
+      &lt;div class=&quot;text-center&quot;&gt;
+        &lt;div class=&quot;font-[Sora] text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#5a8eff] mb-2&quot;&gt;
+          50+
+        &lt;/div&gt;
+        &lt;div class=&quot;text-white/60 text-sm&quot;&gt;Projets Réalisés&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;text-center&quot;&gt;
+        &lt;div class=&quot;font-[Sora] text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#5a8eff] mb-2&quot;&gt;
+          98%
+        &lt;/div&gt;
+        &lt;div class=&quot;text-white/60 text-sm&quot;&gt;Clients Satisfaits&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;text-center&quot;&gt;
+        &lt;div class=&quot;font-[Sora] text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#5a8eff] mb-2&quot;&gt;
+          5+
+        &lt;/div&gt;
+        &lt;div class=&quot;text-white/60 text-sm&quot;&gt;Années d'Expérience&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;text-center&quot;&gt;
+        &lt;div class=&quot;font-[Sora] text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] to-[#5a8eff] mb-2&quot;&gt;
+          24h
+        &lt;/div&gt;
+        &lt;div class=&quot;text-white/60 text-sm&quot;&gt;Délai de Réponse&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;relative py-24 overflow-hidden code-section&quot; id=&quot;szzefiu&quot;&gt;
+  &lt;!-- Animated Background --&gt;
+  &lt;div class=&quot;absolute inset-0 bg-gradient-to-r from-[#0a1929] via-[#1a4d7a]/30 to-[#0a1929]&quot;&gt;
+    &lt;!-- Moving gradient overlay --&gt;
+    &lt;div class=&quot;absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,#0a1929_100%)]&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#00d9ff]/50 to-transparent&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#00d9ff]/50 to-transparent&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Floating particles --&gt;
+  &lt;div class=&quot;absolute inset-0 overflow-hidden pointer-events-none&quot;&gt;
+    &lt;div class=&quot;absolute w-1 h-1 bg-[#00d9ff] rounded-full animate-[float_8s_ease-in-out_infinite]&quot; style=&quot;top: 20%; left: 10%;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute w-2 h-2 bg-[#5a8eff] rounded-full animate-[float_10s_ease-in-out_infinite]&quot; style=&quot;top: 60%; left: 80%;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute w-1 h-1 bg-white rounded-full animate-[float_6s_ease-in-out_infinite]&quot; style=&quot;top: 40%; left: 60%;&quot;&gt;&lt;/div&gt;
+    &lt;div class=&quot;absolute w-1 h-1 bg-[#a78bfa] rounded-full animate-[float_12s_ease-in-out_infinite]&quot; style=&quot;top: 70%; left: 30%;&quot;&gt;&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;relative max-w-4xl mx-auto px-4 text-center&quot;&gt;
+    &lt;!-- Badge --&gt;
+    &lt;div class=&quot;inline-flex items-center gap-2 bg-[#00d9ff]/10 border border-[#00d9ff]/30 rounded-full px-4 py-2 mb-8&quot;&gt;
+      &lt;i class=&quot;fa-solid fa-sparkles text-[#00d9ff]&quot;&gt;&lt;/i&gt;
+      &lt;span class=&quot;text-[#00d9ff] font-medium text-sm&quot;&gt;Collaboration Exclusive&lt;/span&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Main Title --&gt;
+    &lt;h2 class=&quot;font-[Sora] text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight&quot;&gt;
+      Prêt à donner vie à votre
+      &lt;span class=&quot;block text-transparent bg-clip-text bg-gradient-to-r from-[#00d9ff] via-[#5a8eff] to-[#a78bfa]&quot;&gt;projet visuel ?&lt;/span&gt;
+    &lt;/h2&gt;
+
+    &lt;!-- Subtitle --&gt;
+    &lt;p class=&quot;text-white/70 text-lg md:text-xl max-w-2xl mx-auto mb-10&quot;&gt;
+      Chaque grand projet commence par une conversation. Partagez votre vision
+      avec nous et transformons-la en réalité cinématographique.
+    &lt;/p&gt;
+
+    &lt;!-- CTAs --&gt;
+    &lt;div class=&quot;flex flex-col sm:flex-row items-center justify-center gap-4&quot;&gt;
+      &lt;a href=&quot;/contact&quot; class=&quot;group relative inline-flex items-center gap-3 bg-[#00d9ff] hover:bg-[#00c4e6] text-[#0a1929] px-10 py-5 rounded-lg font-bold text-lg transition-all duration-300 hover:shadow-[0_0_40px_rgba(0,217,255,0.5)] hover:scale-105&quot;&gt;
+        &lt;i class=&quot;fa-regular fa-paper-plane&quot;&gt;&lt;/i&gt;
+        &lt;span&gt;Contactez-nous dès maintenant&lt;/span&gt;
+        &lt;i class=&quot;fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-1&quot;&gt;&lt;/i&gt;
+      &lt;/a&gt;
+      &lt;a href=&quot;https://wa.me/212675472280&quot; target=&quot;_blank&quot; class=&quot;inline-flex items-center gap-3 border-2 border-white/20 hover:border-[#25D366] text-white px-10 py-5 rounded-lg font-semibold text-lg transition-all duration-300 hover:bg-[#25D366]/10 hover:text-[#25D366]&quot;&gt;
+        &lt;i class=&quot;fa-brands fa-whatsapp text-2xl&quot;&gt;&lt;/i&gt;
+        &lt;span&gt;WhatsApp&lt;/span&gt;
+      &lt;/a&gt;
+    &lt;/div&gt;
+
+    &lt;!-- Trust badges --&gt;
+    &lt;div class=&quot;flex flex-wrap items-center justify-center gap-8 mt-12 text-white/40 text-sm&quot;&gt;
+      &lt;div class=&quot;flex items-center gap-2&quot;&gt;
+        &lt;i class=&quot;fa-solid fa-shield-halved&quot;&gt;&lt;/i&gt;
+        &lt;span&gt;Devis Gratuit&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;flex items-center gap-2&quot;&gt;
+        &lt;i class=&quot;fa-solid fa-clock&quot;&gt;&lt;/i&gt;
+        &lt;span&gt;Réponse sous 24h&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;flex items-center gap-2&quot;&gt;
+        &lt;i class=&quot;fa-solid fa-handshake&quot;&gt;&lt;/i&gt;
+        &lt;span&gt;Garantie Satisfaction&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+&lt;/div&gt;&lt;div&gt;&lt;footer class=&quot;bg-[#0a1929] border-t border-[#1a4d7a]/30 code-section&quot; id=&quot;global-footer&quot;&gt;
+  &lt;!-- Main Footer Content --&gt;
+  &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16&quot;&gt;
+    &lt;div class=&quot;grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12&quot;&gt;
+      &lt;!-- Brand Column --&gt;
+      &lt;div class=&quot;lg:col-span-1&quot;&gt;
+        &lt;a href=&quot;/&quot; class=&quot;inline-block mb-6&quot;&gt;
+          &lt;img src=&quot;https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/db7c5910-8856-4acf-2898-83538eb0dc00/public&quot; alt=&quot;Illustrator World Studio - IWS&quot; data-logo=&quot;{&amp;quot;id&amp;quot;:&amp;quot;upload-WhatsApp Image 2026-02-21 at 22.48.57.jpeg&amp;quot;,&amp;quot;src&amp;quot;:&amp;quot;upload&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;image&amp;quot;}&quot; class=&quot;h-24 w-auto&quot;&gt;
+        &lt;/a&gt;
+        &lt;p class=&quot;text-white/60 text-sm leading-relaxed mb-6&quot;&gt;
+          Votre partenaire pour des productions audiovisuelles
+          cinématographiques. Nous transformons vos idées en chefs-d'œuvre
+          visuels.
+        &lt;/p&gt;
+        &lt;!-- Social Links --&gt;
+        &lt;div class=&quot;flex items-center gap-4&quot;&gt;
+          &lt;a href=&quot;https://instagram.com/illustrator_world_studio_&quot; target=&quot;_blank&quot; class=&quot;w-10 h-10 bg-[#1a4d7a]/30 rounded-lg flex items-center justify-center text-white hover:bg-[#E4405F] hover:text-white transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-brands fa-instagram text-lg&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+          &lt;a href=&quot;https://wa.me/212675472280&quot; target=&quot;_blank&quot; class=&quot;w-10 h-10 bg-[#1a4d7a]/30 rounded-lg flex items-center justify-center text-white hover:bg-[#25D366] hover:text-white transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-brands fa-whatsapp text-lg&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+          &lt;a href=&quot;mailto:illustratorwoldstudio@gmail.com&quot; class=&quot;w-10 h-10 bg-[#1a4d7a]/30 rounded-lg flex items-center justify-center text-white hover:bg-[#00d9ff] hover:text-[#0a1929] transition-all duration-300&quot;&gt;
+            &lt;i class=&quot;fa-regular fa-envelope text-lg&quot;&gt;&lt;/i&gt;
+          &lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Quick Links --&gt;
+      &lt;div&gt;
+        &lt;h4 class=&quot;font-[Sora] text-lg font-semibold text-white mb-6&quot;&gt;
+          Navigation
+        &lt;/h4&gt;
+        &lt;ul class=&quot;space-y-3&quot;&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/services&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Services&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/portfolio&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Portfolio&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/processus&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Processus&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/a-propos&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;À Propos&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/contact&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Contact&lt;/a&gt;
+          &lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Services Links --&gt;
+      &lt;div&gt;
+        &lt;h4 class=&quot;font-[Sora] text-lg font-semibold text-white mb-6&quot;&gt;
+          Nos Services
+        &lt;/h4&gt;
+        &lt;ul class=&quot;space-y-3&quot;&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/services/filmmaking&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Filmmaking&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/services/clip-video&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Clip Vidéo&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/services/video-publicitaire&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Vidéo Publicitaire&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/services/podcast&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Podcast&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li&gt;
+            &lt;a href=&quot;/services&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Tous les services&lt;/a&gt;
+          &lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+
+      &lt;!-- Contact Info --&gt;
+      &lt;div&gt;
+        &lt;h4 class=&quot;font-[Sora] text-lg font-semibold text-white mb-6&quot;&gt;
+          Contactez-nous
+        &lt;/h4&gt;
+        &lt;ul class=&quot;space-y-4&quot;&gt;
+          &lt;li class=&quot;flex items-start gap-3&quot;&gt;
+            &lt;i class=&quot;fa-solid fa-phone text-[#00d9ff] mt-1&quot;&gt;&lt;/i&gt;
+            &lt;a href=&quot;tel:+212675472280&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;+212 6 75472280&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li class=&quot;flex items-start gap-3&quot;&gt;
+            &lt;i class=&quot;fa-regular fa-envelope text-[#00d9ff] mt-1&quot;&gt;&lt;/i&gt;
+            &lt;a href=&quot;mailto:illustratorwoldstudio@gmail.com&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;illustratorwoldstudio@gmail.com&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li class=&quot;flex items-start gap-3&quot;&gt;
+            &lt;i class=&quot;fa-brands fa-instagram text-[#00d9ff] mt-1&quot;&gt;&lt;/i&gt;
+            &lt;a href=&quot;https://instagram.com/illustrator_world_studio_&quot; target=&quot;_blank&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;@illustrator_world_studio_&lt;/a&gt;
+          &lt;/li&gt;
+          &lt;li class=&quot;flex items-start gap-3&quot;&gt;
+            &lt;i class=&quot;fa-brands fa-whatsapp text-[#00d9ff] mt-1&quot;&gt;&lt;/i&gt;
+            &lt;a href=&quot;https://wa.me/212675472280&quot; target=&quot;_blank&quot; class=&quot;text-white/60 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;WhatsApp Direct&lt;/a&gt;
+          &lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- Bottom Bar --&gt;
+  &lt;div class=&quot;border-t border-[#1a4d7a]/30&quot;&gt;
+    &lt;div class=&quot;max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6&quot;&gt;
+      &lt;div class=&quot;flex flex-col md:flex-row items-center justify-between gap-4&quot;&gt;
+        &lt;p class=&quot;text-white/40 text-sm text-center md:text-left&quot;&gt;
+          © 2026 Illustrator World Studio (IWS). Tous droits réservés.
+        &lt;/p&gt;
+        &lt;div class=&quot;flex items-center gap-6 text-sm&quot;&gt;
+          &lt;a href=&quot;#&quot; class=&quot;text-white/40 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Mentions Légales&lt;/a&gt;
+          &lt;a href=&quot;#&quot; class=&quot;text-white/40 hover:text-[#00d9ff] transition-colors duration-300&quot;&gt;Politique de Confidentialité&lt;/a&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/footer&gt;
+&lt;/div&gt;&lt;/div&gt;&lt;script src=&quot;/embed/main.umd.js&quot;&gt;&lt;/script&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/body&gt;&lt;/html&gt;" style="width: 100%; height: 100%; top: 0px;"></iframe>
+<style>
+  /* 1. On force l'affichage en plein écran sans bordures */
+  iframe, .frame-root, .frame-content {
+    border: none !important;
+    outline: none !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    z-index: 999999;
+  }
+
+  /* 2. On s'assure que rien ne dépasse sur les côtés (anti-bug mobile) */
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+    width: 100% !important;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* 3. On enlève les contours bleus de sélection du mode édition */
+  .hovered-element, .clicked-element, .clicked-code-section {
+    outline: none !important;
+    border: none !important;
+  }
+</style>
+
+<script>
+  // Ce petit script permet au bouton "Menu" de fonctionner sur téléphone
+  document.addEventListener('DOMContentLoaded', function() {
+    const btn = document.querySelector('[data-landingsite-mobile-menu-toggle]');
+    const menu = document.querySelector('[data-landingsite-mobile-menu]');
+    if (btn && menu) {
+      btn.onclick = function() {
+        menu.classList.toggle('hidden');
+      };
+    }
+  });
+</script>
+<style>
+  /* Supprime le cadre et force le plein écran partout */
+  iframe, .frame-root, .frame-content {
+    border: none !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    margin: 0 !important;
+    z-index: 9999;
+  }
+
+  /* Empêche le site de bouger de gauche à droite sur téléphone */
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+    width: 100% !important;
+    height: 100% !important;
+    position: fixed; /* Évite les rebonds bizarres sur mobile */
+  }
+
+  /* Cache les outils d'édition qui créent des bordures bleues */
+  .hovered-element, .clicked-element { 
+    outline: none !important; 
+  }
+</style>
+
+<script>
+  (function() {
+    // 1. Force le "zoom" correct sur téléphone
+    var meta = document.createElement('meta');
+    meta.name = "viewport";
+    meta.content = "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no";
+    document.getElementsByTagName('head')[0].appendChild(meta);
+
+    // 2. Active le menu "Hamburger" pour le mobile
+    document.addEventListener('click', function(e) {
+      if (e.target.closest('[data-landingsite-mobile-menu-toggle]')) {
+        var menu = document.querySelector('[data-landingsite-mobile-menu]');
+        if (menu) {
+          menu.classList.toggle('hidden');
+          menu.style.display = menu.classList.contains('hidden') ? 'none' : 'block';
+          menu.style.backgroundColor = 'white'; // Assure la visibilité
+        }
+      }
+    });
+
+    // 3. Correction des images trop larges sur mobile
+    var fixImages = function() {
+      var imgs = document.querySelectorAll('img');
+      imgs.forEach(function(img) {
+        img.style.maxWidth = '100%';
+        img.style.height = 'auto';
+      });
+    };
+    window.onload = fixImages;
+  })();
+</script>
